@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>SIGNUP</title>
+  <script src="https://kit.fontawesome.com/1daa700264.js" crossorigin="anonymous"></script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Syne:wght@400..800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="login_signup.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #name-error,
+    #email-error,
+    #pass-error,
+    #fullName-error {
+      color: red;
+      display: none;
+    }
+
+    .container h1 {
+        font-size: 2rem;
+        font-weight: bolder;
+        color: var(--primary-color);
+        text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .container h1 .logo {
+        color: var(--primary-color);
+        padding-right: 1rem;
+      }
+      h2{
+        padding-bottom: 1rem;
+      }
+  </style>
+
+  
+
+  </head>
+
+<body>
+  <div class="container">
+    <h1>
+      <i class="fas fa-graduation-cap logo"></i>
+      ZOHO LEARN
+    </h1>
+    <form action="" id="signup-form">
+      <h2>Signup</h2>
+      <input type="text" placeholder="Enter your full name" id="fullName" required>
+      <label for="name" id="fullName-error"></label>
+      <input type="text" placeholder="Enter the user name" id="name" required>
+      <label for="name" id="name-error"></label>
+      <input type="email" placeholder="Email Address" id="email" required>
+      <label for="name" id="email-error"></label>
+      <input type="password" placeholder="Password" id="password" required >
+      <input type="password" placeholder="Confirm Password" id="confirmPass" required>
+      <label for="name" id="pass-error"></label>
+      <div>
+        <input type="checkbox" id="checkbox" required>
+        <label for="checkbox">I agree to the <a href="">Terms and Conditions</a></label>
+      </div>
+      <input type="submit" value="Sign Up">
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </form>
+  </div>
+
+  <script src="login_signup.js">
+  </script>
+
+</body>
+
+</html>

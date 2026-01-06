@@ -1,0 +1,281 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    list-style-type: none;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+ 
+
+}
+
+:root {
+    --primary-color: #4338CA;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background-color: #F9FAFB;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100vw;
+}
+
+/* -----------------header---------------------- */
+header {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem 10rem;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+   background-color: white;
+}
+
+header ul{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+header ul li a{
+    color: black;
+    font-size: 1.1rem;
+    padding-bottom: 1rem;
+}
+header ul li a:hover{
+    border-bottom: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    transition: color 0.3s;
+}
+
+header > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+}
+
+header > div .user-profile {
+    width: 3.5rem;
+    border-radius: 50%;
+    height: 3.5rem;
+    cursor: pointer;
+}
+button{
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem;
+    border-radius: .5rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+header h1 {
+    font-size: 1.5rem;
+    font-weight: bolder;
+    color: var(--primary-color);
+}
+
+header h1 .logo {
+    color: var(--primary-color);
+    padding-right: 1rem;
+}
+
+header > div a {
+    font-size: 2rem;
+    color: var(--primary-color);
+}
+
+
+/* ----------------main------------------------ */
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+/*-----------------main > card-section---------------- */
+.dashboard-container,.payment-container {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    /* padding: 1rem; */
+    gap: 3rem;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+    background-color: #FFFFFF;
+    box-shadow: var(--shadow);
+    padding: 2rem;
+}
+
+
+.card-container .card {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    background-color: white;
+    padding: 1rem 2rem;
+    border-radius: .5rem;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+}
+.card-container .card:hover{
+    transform: scale(1.02);
+    transition: all 1s ease;
+}
+
+.card-container .card h3 {
+    font-size: 2.9rem;
+}
+
+.card-container .card p {
+    font-weight: 500;
+    color: gray;
+}
+
+.card-container .card .icon-div {
+    width: 4rem;
+    height: 4rem;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 2.3rem;
+}
+
+.card-container .icon-div i {
+    font-size: 2rem;
+}
+
+
+/* ----------------main > admin-section------------------ */
+.admin-section,.payment-section {
+    padding: 1rem;
+    background-color: white;
+    border-radius: 0.75rem;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.section-header,.order-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.btn-submit {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-textarea {
+    min-height: 100px;
+}
+
+footer{
+    margin-top: 15rem;
+    text-align: center;
+    color: rgb(179, 173, 173);
+    background-color: black;
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+.btn-publish{
+    margin-top: 1rem;
+    padding: .5rem;
+}
+
+.msgDiv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    border-radius: 1rem;
+    gap: 1rem;
+}
+.btnOk{
+    width: 5rem;
+    font-weight: 800;
+}
+.msgPara{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.msgDivContainer{
+    position: fixed;
+    top: 0;
+    height: 100vh;
+    z-index: 1000;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.1);   
+    background: url(https://assets.dochipo.com/editor/animations/confetti/9661d0af-e2f0-410e-b538-5da8a5adfff1.gif);
+    background-repeat: repeat;
+    background-size: contain;
+    backdrop-filter: blur(30px);
+}
+#green{
+    background-color: rgba(0, 0, 0, 0.4);
+}
+#red{
+    background-color: rgba(255, 0, 0,0.6);
+}
+
+#backRemoveInRed{
+    background: none;
+}
+#backRemove{
+    background-color: rgba(0, 0, 0, 0.4);
+}

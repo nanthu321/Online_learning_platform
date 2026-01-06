@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8"/>
+  <title>LOGIN</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Syne:wght@400..800&display=swap"
+    rel="stylesheet">
+    <script src="https://kit.fontawesome.com/1daa700264.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login_signup.css">
+
+  <head>
+    <style>
+      label a {
+        display: flex;
+        justify-content: flex-end;
+        padding: 1rem 0rem 1rem 1rem;
+        color: #4338CA;
+      }
+
+      #login-error {
+        color: red;
+        display: none;
+      }
+
+      .container h1 {
+        font-size: 2rem;
+        font-weight: bolder;
+        color: var(--primary-color);
+        text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      .container h1 .logo {
+        color: var(--primary-color);
+        padding-right: 1rem;
+      }
+      h2{
+        padding-bottom: 1rem;
+      }
+
+    </style>
+
+  </head>
+
+<body>
+  <div class="container">
+    <h1>
+      <i class="fas fa-graduation-cap logo"></i>
+      ZOHO LEARN
+    </h1>
+    <form action="#" id="login-form">
+      <h2>Login</h2>
+      <input type="text" placeholder="Enter the user name" id="name" required>
+      <input type="password" placeholder="Password" id="password" required>
+      <label for="" id="login-error"></label>
+      <label><a href="forgot_pass.html">Forgot Password</a></label>
+
+      <input type="submit" value="Login">
+      <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+    </form>
+  </div>
+
+  <script  src="login_signup.js"></script>
+
+</body>
+
+</html>

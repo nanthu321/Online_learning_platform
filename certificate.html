@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet">
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 2rem;
+            height: 100vh;
+        }
+
+        .certificate-container {
+            display: flex;
+            flex-direction: column;
+            border: .5rem solid #4338CA;
+            border-radius: 2rem;
+            padding: 1rem;
+        }
+
+        .certificate-container-header {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 2rem 10rem;
+            text-align: center;
+        }
+
+        .outline {
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #4338CA;
+            border-radius: 2rem;
+            padding: 5rem 13rem;
+            padding: 1rem;
+            gap: 1rem;
+        }
+
+        h1 {
+            color: #4338CA;
+            font-size: 3rem;
+            padding: 1rem;
+            font-weight: 900;
+        }
+
+        .certificate-container-header h3:nth-child(1) {
+            color: rgba(0, 0, 0, 0.7);
+            font-size: 1.7rem;
+        }
+
+        .certificate-container-header p:nth-child(3) {
+            font-size: 1.3rem;
+            padding-bottom: 1.5rem;
+        }
+
+        #name {
+            font-size: 2rem;
+            border-bottom: 2.5px solid #4338CA;
+            padding-bottom: 5px;
+            color: #4338CA;
+        }
+
+        .certificate-container-header p:nth-child(5) {
+            padding-bottom: 1.5rem;
+            padding-top: 1rem;
+            font-size: 1.2rem;
+        }
+
+        #courseTitle {
+            font-size: 1.9rem;
+            font-weight: 0;
+            padding-bottom: .5rem;
+            font-style: italic;
+        }
+
+        .certificate-container-header p:nth-child(7) {
+            font-size: 1.2rem;
+            padding-bottom: 1.5rem;
+        }
+
+        .certificate-container-footer {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem 2rem;
+        }
+
+        .certificate-container-footer div p:nth-child(2) {
+            font-size: 1.3rem;
+            border-top: 1px solid gray;
+            padding: 1rem 4rem;
+
+        }
+
+        #instructorSign,
+        #compDate {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: normal;
+        }
+
+        #instructorSign {
+            font-family: 'Alex Brush', cursive;
+            font-size: 2rem;
+        }
+
+        .btn-div {
+            display: flex;
+            gap: 2rem;
+        }
+
+        button {
+            padding: 1.5rem;
+            border: none;
+            color: white;
+            font-size: 1.2rem;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            transition: transform 1s;
+        }
+
+        #btn-download {
+            background-color: #4338CA;
+        }
+
+        #btn-home {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="certificate-container" id="certificate-container">
+            <div class="outline">
+                <div class="certificate-container-header">
+                    <h3>ZOHO LEARN</h3>
+                    <h1>Certificate of Completion</h1>
+                    <p>This is to certify that</p>
+                    <h2 id="name">Click to enter your name</h2>
+                    <p>has successfully completed the course</p>
+                    <h3 id="courseTitle">Advanced Web Development</h3>
+                </div>
+
+                <div class="certificate-container-footer">
+                    <div>
+                        <p id="compDate">30/09</p>
+                        <p>Date</p>
+                    </div>
+                    <div>
+                        <p id="instructorSign">Nantha</p>
+                        <p>Instructor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="btn-div">
+            <button id="btn-home">Home</button>
+            <button id="btn-download">Download</button>
+        </div>
+    </div>
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+<script>
+
+    let name = document.getElementById("name");
+    let courseTitle = document.getElementById("courseTitle");
+    let compDate = document.getElementById("compDate");
+    let instructorSign = document.getElementById("instructorSign");
+    document.getElementById("btn-home")?.addEventListener("click", () => window.location.href = "users.html");
+    let params = new URLSearchParams(window.location.search);
+    let title = params.get("title");
+    let educator = params.get("educator");
+    let fullName = params.get("fullName")
+    console.log(fullName)
+    name.innerText = fullName
+    courseTitle.innerText = title;
+    instructorSign.innerText = educator;
+    let date = new Date();
+
+    let day = date.getDate();
+    let month = date.getMonth() + 1;
+    let year = date.getFullYear();
+
+    let fulldate = `${day}/${month}/${year}`;
+    compDate.innerText = fulldate;
+    
+
+    document.getElementById("btn-download")?.addEventListener("click", () => {
+        let cert = document.getElementById("certificate-container");
+        html2canvas(cert).then(canvas => {
+            const imageData = canvas.toDataURL("image/png");
+            const link = document.createElement("a");
+            link.href = imageData;
+            link.download = "certificate.png";
+            link.click();
+        })
+    });
+</script>
+
+</html>

@@ -1,0 +1,142 @@
+
+.home-container {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    padding: 2rem;
+    gap: 10rem;
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    overflow-x: hidden;
+}
+
+.home .home-left-section,
+.home-right-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.home-left-section h1 {
+    font-size: 2.4rem;
+}
+
+.home-left-section>div {
+    width: 70%;
+}
+
+.home-left-section>div p {
+    line-height: 1.7rem;
+    font-size: 1.2rem;
+}
+
+.home-left-section button {
+    width: 30%;
+}
+
+.home-right-section img {
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem;
+}
+
+/* course-container */
+
+.course-container,.premium-container{
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    flex-wrap: wrap;
+    box-shadow: var(--shadow);
+    padding: 2rem;
+    background-color: #FFFFFF;
+}
+
+.course-container .course-card-section,.premium-card-section{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.course-card-section .course-card {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width:18rem;
+    border-radius: 1rem;
+    background-color: yellow;
+    padding: 1rem;
+    background-color: #FFFFFF;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+}
+.course-card:hover{
+    transform: scale(1.02);
+    transition: all 1s ease;
+}
+.premium-card:hover{
+    transform: scale(1.02);
+    transition: all 1s ease;
+}
+.course-card-section .course-card img{
+    padding-bottom: 1rem;
+    width: 100%;
+    border-radius: 1rem;
+}
+.course-card-section .course-card .course-name{
+    font-weight: 900;
+    padding-bottom: .4rem;
+    font-size: 1.1rem;
+}
+.course-card-section .course-card .prize-rating-div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: .5rem;
+}
+.rating{
+    color: #FACC15;
+    font-size: 1.5rem;
+}
+.prize{
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    padding: .2rem .5rem;
+    border-radius: .4rem;
+    color: var(--primary-color);
+}
+
+.premium-card {
+    display: flex;
+    flex-direction: column;
+    width:23rem;
+    border-radius: 1rem;
+    background-color: yellow;
+    padding: 1rem;
+    background-color: #FFFFFF;
+    box-shadow: var(--shadow);
+    gap: 1rem;
+}
+
+.premium-card h2{
+    font-size: 2rem;
+}
+.premium-card h2 span{
+    font-size: 1rem;
+    color: gray;
+}
+.premium-card p i{
+    color:#10B981;
+    padding-right: .6rem;
+}
+.premium-card h3{
+    font-size: 1.5rem;
+}
+
+
+
